@@ -1,0 +1,336 @@
+Universal 1
+
+%1-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%1-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%1-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%1-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%1-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%1-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+Universal 3
+
+%3-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%3-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%3-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%3-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%3-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%3-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%3-Prep-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP<<N}
+
+%3-Post-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP>>N}
+
+
+Universal 4
+
+%4-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%4-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%4-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%4-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%4-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%4-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%4-Prep-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP<<N}
+
+%4-Post-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP>>N}
+
+
+Universal 6
+
+%6-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%6-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%6-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%6-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%6-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%6-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+Universal 7
+
+%7-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%7-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%7-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%7-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%7-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%7-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%7-ADV-beforeV
+
+pattern {V [upos=VERB]; 
+V -[mod]-> ADV;  ADV [upos=ADV];
+V>>ADV}
+
+
+%7-ADV-afterV
+
+pattern {V [upos=VERB]; 
+V -[mod]-> ADV;  ADV [upos=ADV];
+V<<ADV}
+
+
+
+Universal 13
+
+%13-OBJ-bef
+pattern {V[upos=VERB]; O[upos=NOUN|PROPN]; V-[comp:obj]-> O; V>>O}
+
+%13-OBJ-aft
+pattern {V[upos=VERB]; O[upos=NOUN|PROPN]; V-[comp:obj]-> O; V<<O}
+
+%13-VERBdependent-before
+pattern {V[upos=VERB]; VD[upos=VERB]; V-[1=comp]-> VD; V>>VD}
+
+%13-VERBdependent-after
+pattern {V[upos=VERB]; VD[upos=VERB]; V-[1=comp]-> VD; V<<VD}
+
+
+Universal 17
+
+%17-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%17-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%17-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%17-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%17-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%17-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%17-ADJ-after
+pattern {N[upos=NOUN|PROPN]; N-[mod]-> ADJ; ADJ[upos=ADJ]; N<<ADJ}
+
+
+%17-ADJ-before
+pattern {N[upos=NOUN|PROPN]; N-[mod]-> ADJ; ADJ[upos=ADJ]; N>>ADJ}
+
+
+Universal 18
+
+%18; ADJ-before
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod]-> ADJ;  ADJ [upos=ADJ]; ADJ<< N}
+
+
+
+%18; ADJ-after
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod]-> ADJ;  ADJ [upos=ADJ]; ADJ>> N}
+
+
+%18; DEM-before
+pattern {N [upos=NOUN|PROPN]; 
+N -[det]-> DEM;  DEM [upos=DET, PronType=Dem]; DEM<< N}
+
+%18; DEM-after
+pattern {N [upos=NOUN|PROPN]; 
+N -[det]-> DEM;  DEM [upos=DET, PronType=Dem]; DEM>> N}
+
+%18; NUM-before
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod]-> NUM;  NUM [upos=NUM]; NUM<< N}
+
+
+%18; NUM-after
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod]-> NUM;  NUM [upos=NUM]; NUM>> N}
+
+
+
+Universal 19
+
+%19; ADJ-befN
+pattern {N [upos=NOUN]; 
+N -[mod]-> ADJ; ADJ [upos=ADJ]; ADJ<<N }
+
+%19; ADJ-aftN
+pattern {N [upos=NOUN]; 
+N -[mod]-> ADJ; ADJ [upos=ADJ]; ADJ>>N }
+
+
+
+Universal 24
+
+%24-Rel-Basic-aft
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod@relcl]-> VERB; VERB [upos=VERB|AUX]; N<<VERB}
+
+%24-Rel-Basic-bef
+pattern {N [upos=NOUN|PROPN]; 
+N -[mod@relcl]-> VERB; VERB [upos=VERB|AUX]; N>>VERB}
+
+%24-Prep-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP<<N}
+
+%24-Post-N
+pattern {ADP [upos=ADP]; ADP -[comp:obj]-> N;  N [upos=NOUN|PROPN]; ADP>>N}
+%24; ADJ-befN
+pattern {N [upos=NOUN]; 
+N -[mod]-> ADJ; ADJ [upos=ADJ]; ADJ<<N }
+
+%24; ADJ-aftN
+pattern {N [upos=NOUN]; 
+N -[mod]-> ADJ; ADJ [upos=ADJ]; ADJ>>N }
+
+Universal 25
+
+%25-PN-before
+pattern {V [upos=VERB]; 
+V -[comp:obj]-> PN;  PN[upos=PRON]; V>> PN}
+
+
+%25-PN-after
+pattern {V [upos=VERB]; 
+V -[comp:obj]-> PN;  PN[upos=PRON]; V<< PN}
+
+
+%25-N-before
+pattern {V [upos=VERB]; 
+V -[comp:obj]-> N;  N[upos=NOUN|PROPN]; V>> N}
+
+%25-N-after
+pattern {V [upos=VERB]; 
+V -[comp:obj]-> N;  N[upos=NOUN|PROPN]; V<< N}
+
+
+
+Universal 41
+
+%41-SVO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%41-SOV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S << O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+
+%41-VSO
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S << O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%41-VOS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V<<O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%41-OSV
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V >> S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%41-OVS
+pattern {V [upos=VERB]; V -[subj]-> S;  S [upos=PROPN|NOUN]; V -[comp:obj]-> O; O [upos=PROPN|NOUN];V << S; S >> O; V>>O}
+without {V -[punct]-> P; P [lemma="?"|"!"]}
+
+%41-CASE
+
+pattern { CASE [Case] }
+
+
